@@ -36,6 +36,7 @@ DEVICE_COMPONENTS_PATH = ROOT / "assets" / "device_components.json"
 SVG_RENDER_SCRIPT = ROOT / "scripts" / "svg_render.mjs"
 
 OUT_DRAWABLE = ROOT / "output" / "drawable-nodpi"
+OUT_DRAWABLE_XML = ROOT / "output" / "drawable"
 OUT_XML = ROOT / "output" / "xml"
 OUT_VALUES = ROOT / "output" / "values"
 PREVIEW_DIR = ROOT / "preview"
@@ -234,6 +235,76 @@ def generate_calendar_icons(base: Image.Image, upon: Image.Image, force: bool = 
             icon.save(OUT_DRAWABLE / f"calendar_{day}.png")
 
 
+def generate_dynamic_clock_layers() -> None:
+    """Generate 4 separate 192x192 layers + layer-list XML for Android <dynamic-clock>."""
+    raw_dial = LOCAL_DIR / "ios_clock_dial_raw.png"
+    if not raw_dial.exists():
+        return
+
+    OUT_DRAWABLE_XML.mkdir(parents=True, exist_ok=True)
+    margin = int(RENDER_SIZE * 0.04)
+    inner_size = RENDER_SIZE - 2 * margin
+    sq_mask = create_squircle_mask(RENDER_SIZE, margin=margin, exponent=4.6)
+
+    dial_img = Image.open(raw_dial).convert("RGBA").resize((inner_size, inner_size), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+    canvas.paste(dial_img, (margin, margin))
+    dial_out = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+    dial_out.paste(canvas, (0, 0), sq_mask)
+    dial_out.resize((ICON_SIZE, ICON_SIZE), Image.Resampling.LANCZOS).save(OUT_DRAWABLE / "ios_clock_dial.png")
+
+    cx = cy = RENDER_SIZE / 2.0
+
+    def draw_hand_layer(deg_from_12: float, length: float, tail: float, width: float, color: tuple, cap: bool = False) -> Image.Image:
+        layer = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        rad = math.radians(deg_from_12 - 90.0)
+        x1 = cx - tail * math.cos(rad)
+        y1 = cy - tail * math.sin(rad)
+        x2 = cx + length * math.cos(rad)
+        y2 = cy + length * math.sin(rad)
+        d.line([(x1, y1), (x2, y2)], fill=color, width=int(width))
+        r = width / 2.0
+        d.ellipse([x1 - r, y1 - r, x1 + r, y1 + r], fill=color)
+        d.ellipse([x2 - r, y2 - r, x2 + r, y2 + r], fill=color)
+        if cap:
+            ro = RENDER_SIZE * 0.020
+            ri = RENDER_SIZE * 0.010
+            d.ellipse([cx - ro, cy - ro, cx + ro, cy + ro], fill=color)
+            d.ellipse([cx - ri, cy - ri, cx + ri, cy + ri], fill=(20, 20, 22, 255))
+        return layer.resize((ICON_SIZE, ICON_SIZE), Image.Resampling.LANCZOS)
+
+    # 10:09:30 default orientation matching <dynamic-clock defaultHour="10" defaultMinute="9" defaultSecond="30">
+    draw_hand_layer(304.5, inner_size * 0.21, 0, inner_size * 0.024, (245, 245, 247, 255)).save(OUT_DRAWABLE / "ios_clock_hour.png")
+    draw_hand_layer(54.0, inner_size * 0.32, 0, inner_size * 0.018, (245, 245, 247, 255)).save(OUT_DRAWABLE / "ios_clock_minute.png")
+    draw_hand_layer(180.0, inner_size * 0.35, inner_size * 0.07, inner_size * 0.008, (255, 159, 10, 255), cap=True).save(OUT_DRAWABLE / "ios_clock_second.png")
+
+    live_xml = """<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ios_clock_dial" />
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_hour"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_minute"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_second"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+</layer-list>
+"""
+    (OUT_DRAWABLE_XML / "ios_clock_live.xml").write_text(live_xml, encoding="utf-8")
+
+
 def render_single_entry(entry: dict, base: Image.Image, upon: Image.Image) -> tuple[str, str, bool]:
     icon_id = entry["id"]
     label = entry["label"]
@@ -251,6 +322,22 @@ def render_single_entry(entry: dict, base: Image.Image, upon: Image.Image) -> tu
         out_img = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
         out_img.paste(canvas, (0, 0), sq_mask)
         out_img.resize((ICON_SIZE, ICON_SIZE), Image.Resampling.LANCZOS).save(OUT_DRAWABLE / f"{icon_id}.png")
+        return icon_id, label, False
+
+    if entry.get("full_bleed_overlay"):
+        src = LOCAL_DIR / slug
+        margin = int(RENDER_SIZE * 0.04)
+        inner_size = RENDER_SIZE - 2 * margin
+        fg = Image.open(src).convert("RGBA").resize((inner_size, inner_size), Image.Resampling.LANCZOS)
+        canvas = base.copy()
+        overlay = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+        overlay.paste(fg, (margin, margin))
+        sq_mask = create_squircle_mask(RENDER_SIZE, margin=margin, exponent=4.6)
+        clipped_fg = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+        clipped_fg.paste(overlay, (0, 0), sq_mask)
+        canvas.alpha_composite(clipped_fg)
+        canvas.alpha_composite(upon)
+        canvas.resize((ICON_SIZE, ICON_SIZE), Image.Resampling.LANCZOS).save(OUT_DRAWABLE / f"{icon_id}.png")
         return icon_id, label, False
 
     if provider == "local":
@@ -312,6 +399,9 @@ def write_android_xmls(catalog: list[dict]) -> None:
         '    <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="calendar_" />',
         '    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />',
         "",
+        "    <!-- Dynamic Clock -->",
+        '    <dynamic-clock drawable="ios_clock_live" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="9" defaultSecond="30" />',
+        "",
         "    <!-- Static Calendar Fallbacks (for launchers/Theme Park ignoring <calendar>) -->",
         '    <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" drawable="calendar_17" />',
         '    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_17" />',
@@ -324,6 +414,7 @@ def write_android_xmls(catalog: list[dict]) -> None:
 
     for entry in catalog:
         icon_id = entry["id"]
+        af_drawable = "ios_clock_live" if icon_id == "ios_clock" else icon_id
         dr_lines.append(f'    <item drawable="{escape(icon_id)}" />')
         ip_lines.append(f"        <item>{escape(icon_id)}</item>")
         emitted: set[str] = set()
@@ -333,16 +424,16 @@ def write_android_xmls(catalog: list[dict]) -> None:
                 for comp in comps:
                     if comp not in emitted:
                         emitted.add(comp)
-                        af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
+                        af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(af_drawable)}" />')
             else:
                 comp = f"ComponentInfo{{{pkg}/{pkg}.MainActivity}}"
                 if comp not in emitted:
                     emitted.add(comp)
-                    af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
+                    af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(af_drawable)}" />')
         for comp in entry.get("components", []):
             if comp not in emitted:
                 emitted.add(comp)
-                af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
+                af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(af_drawable)}" />')
 
     # System / iconless placeholder mapping (e.g. CorePatch)
     for comp in device_comps.get("org.lsposed.corepatch", []):
@@ -416,8 +507,9 @@ def main() -> None:
         compose_icon(base, upon, glyph, scale=0.78).save(OUT_DRAWABLE / "bugdroid_default.png")
         preview_entries.append(("bugdroid_default", "Bugdroid"))
 
-    print("2. Checking dynamic calendar icons (1..31)...")
+    print("2. Checking dynamic calendar & live clock icons...")
     generate_calendar_icons(base, upon, force=args.force_calendar)
+    generate_dynamic_clock_layers()
     preview_entries.append(("calendar_17", "Calendar 17"))
 
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))

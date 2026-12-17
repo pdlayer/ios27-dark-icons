@@ -1502,10 +1502,10 @@
     "id": "shizuku",
     "label": "Shizuku",
     "source": "local:shizuku.png",
-    "scale": 0.56,
     "packages": [
       "moe.shizuku.privileged.api"
-    ]
+    ],
+    "full_bleed_overlay": true
   },
   {
     "id": "altel",
@@ -1564,8 +1564,8 @@
   {
     "id": "theme_park",
     "label": "Theme Park",
-    "source": "local:theme_park.png",
-    "scale": 0.64,
+    "source": "local:theme_park.svg",
+    "scale": 0.62,
     "packages": [
       "com.samsung.android.themedesigner"
     ]
@@ -1574,7 +1574,7 @@
     "id": "keys_cafe",
     "label": "Keys Cafe",
     "source": "local:keys_cafe.png",
-    "scale": 0.62,
+    "scale": 0.58,
     "packages": [
       "com.samsung.android.keyscafe"
     ]
@@ -1601,7 +1601,7 @@
     "id": "steam_chat",
     "label": "Steam Chat",
     "source": "local:steam_chat.png",
-    "scale": 0.58,
+    "scale": 0.57,
     "packages": [
       "com.valvesoftware.android.steam.friendsui"
     ]
@@ -1609,7 +1609,7 @@
   {
     "id": "brawl_stars",
     "label": "Brawl Stars",
-    "source": "local:brawl_stars.png",
+    "source": "local:brawl_stars.svg",
     "scale": 0.62,
     "packages": [
       "com.supercell.brawlstars"
@@ -1619,7 +1619,7 @@
     "id": "google_wallpapers",
     "label": "Wallpapers",
     "source": "local:google_wallpapers.png",
-    "scale": 0.6,
+    "scale": 0.62,
     "packages": [
       "com.google.android.apps.wallpaper"
     ]

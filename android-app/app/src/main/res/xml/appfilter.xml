@@ -21,6 +21,9 @@
     <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="calendar_" />
     <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />
 
+    <!-- Dynamic Clock -->
+    <dynamic-clock drawable="ios_clock_live" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="9" defaultSecond="30" />
+
     <!-- Static Calendar Fallbacks (for launchers/Theme Park ignoring <calendar>) -->
     <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" drawable="calendar_17" />
     <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_17" />
@@ -207,8 +210,8 @@
     <item component="ComponentInfo{com.google.android.GoogleCamera/com.google.android.GoogleCamera.MainActivity}" drawable="ios_camera" />
     <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ios_settings" />
     <item component="ComponentInfo{com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity}" drawable="ios_weather" />
-    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="ios_clock" />
-    <item component="ComponentInfo{com.google.android.deskclock/com.google.android.deskclock.MainActivity}" drawable="ios_clock" />
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}" drawable="ios_clock_live" />
+    <item component="ComponentInfo{com.google.android.deskclock/com.google.android.deskclock.MainActivity}" drawable="ios_clock_live" />
     <item component="ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator}" drawable="ios_calculator" />
     <item component="ComponentInfo{com.google.android.calculator/com.google.android.calculator.MainActivity}" drawable="ios_calculator" />
     <item component="ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity}" drawable="ios_notes" />

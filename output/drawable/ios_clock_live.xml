@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ios_clock_dial" />
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_hour"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_minute"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+    <item>
+        <rotate
+            android:drawable="@drawable/ios_clock_second"
+            android:pivotX="50%"
+            android:pivotY="50%" />
+    </item>
+</layer-list>

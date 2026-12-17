@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DRAWABLE = ROOT / "output" / "drawable-nodpi"
+OUT_DRAWABLE_XML = ROOT / "output" / "drawable"
 OUT_XML = ROOT / "output" / "xml"
 OUT_VALUES = ROOT / "output" / "values"
 
@@ -26,6 +27,12 @@ def main() -> None:
     pngs = sorted(OUT_DRAWABLE.glob("*.png"))
     for p in pngs:
         shutil.copy2(p, target_nodpi / p.name)
+
+    if OUT_DRAWABLE_XML.exists():
+        target_drawable = ANDROID_RES / "drawable"
+        target_drawable.mkdir(parents=True, exist_ok=True)
+        for xml_p in OUT_DRAWABLE_XML.glob("*.xml"):
+            shutil.copy2(xml_p, target_drawable / xml_p.name)
 
     target_xml = ANDROID_RES / "xml"
     target_xml.mkdir(parents=True, exist_ok=True)
