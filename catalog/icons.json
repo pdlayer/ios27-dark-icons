@@ -226,7 +226,7 @@
   {
     "id": "steam",
     "label": "Steam",
-    "source": "dashboard-icons:steam",
+    "source": "local:steam.svg",
     "packages": [
       "com.valvesoftware.android.steam.community"
     ]
@@ -1319,8 +1319,7 @@
     "source": "local:samsung_browser.svg",
     "packages": [
       "com.sec.android.app.sbrowser"
-    ],
-    "scale": 0.66
+    ]
   },
   {
     "id": "samsung_wallet",
@@ -1328,8 +1327,7 @@
     "source": "local:samsung_wallet.png",
     "packages": [
       "com.samsung.android.spay"
-    ],
-    "scale": 0.6
+    ]
   },
   {
     "id": "gboard",
@@ -1346,7 +1344,7 @@
     "packages": [
       "com.exteragram.messenger"
     ],
-    "scale": 0.48,
+    "scale": 0.49,
     "components": [
       "ComponentInfo{com.exteragram.messenger/org.telegram.ui.LaunchActivity}"
     ]
@@ -1484,7 +1482,6 @@
     "id": "galaxy_store",
     "label": "Galaxy Store",
     "source": "local:galaxy_store.svg",
-    "scale": 0.58,
     "packages": [
       "com.sec.android.app.samsungapps"
     ]
@@ -1493,7 +1490,6 @@
     "id": "mt_manager",
     "label": "MT Manager",
     "source": "local:mt_manager.svg",
-    "scale": 0.62,
     "packages": [
       "bin.mt.plus"
     ]
@@ -1511,7 +1507,6 @@
     "id": "altel",
     "label": "Altel",
     "source": "local:altel.png",
-    "scale": 0.56,
     "packages": [
       "kz.altel.app"
     ]
@@ -1520,7 +1515,6 @@
     "id": "adblock_sbrowser",
     "label": "AdBlock Plus",
     "source": "thesvg:adblock-plus",
-    "scale": 0.6,
     "packages": [
       "com.betafish.adblocksbrowser"
     ]
@@ -1529,7 +1523,6 @@
     "id": "morphe",
     "label": "Morphe",
     "source": "local:morphe.svg",
-    "scale": 0.56,
     "packages": [
       "app.morphe.manager"
     ]
@@ -1538,7 +1531,6 @@
     "id": "dfroot",
     "label": "DFRoot",
     "source": "local:dfroot.svg",
-    "scale": 0.6,
     "packages": [
       "df.root"
     ]
@@ -1547,7 +1539,6 @@
     "id": "idroid",
     "label": "iDroid",
     "source": "local:idroid.svg",
-    "scale": 0.62,
     "packages": [
       "dev.idroid.panel"
     ]
@@ -1556,7 +1547,6 @@
     "id": "good_lock",
     "label": "Good Lock",
     "source": "local:good_lock.png",
-    "scale": 0.58,
     "packages": [
       "com.samsung.android.goodlock"
     ]
@@ -1565,7 +1555,6 @@
     "id": "theme_park",
     "label": "Theme Park",
     "source": "local:theme_park.svg",
-    "scale": 0.62,
     "packages": [
       "com.samsung.android.themedesigner"
     ]
@@ -1574,7 +1563,6 @@
     "id": "keys_cafe",
     "label": "Keys Cafe",
     "source": "local:keys_cafe.png",
-    "scale": 0.58,
     "packages": [
       "com.samsung.android.keyscafe"
     ]
@@ -1583,7 +1571,6 @@
     "id": "sound_assistant",
     "label": "Sound Assistant",
     "source": "local:sound_assistant.png",
-    "scale": 0.6,
     "packages": [
       "com.samsung.android.soundassistant"
     ]
@@ -1592,7 +1579,6 @@
     "id": "kwgt",
     "label": "KWGT",
     "source": "local:kwgt.png",
-    "scale": 0.58,
     "packages": [
       "org.kustom.widget"
     ]
@@ -1601,7 +1587,6 @@
     "id": "steam_chat",
     "label": "Steam Chat",
     "source": "local:steam_chat.png",
-    "scale": 0.57,
     "packages": [
       "com.valvesoftware.android.steam.friendsui"
     ]
@@ -1610,7 +1595,6 @@
     "id": "brawl_stars",
     "label": "Brawl Stars",
     "source": "local:brawl_stars.svg",
-    "scale": 0.62,
     "packages": [
       "com.supercell.brawlstars"
     ]
@@ -1619,7 +1603,6 @@
     "id": "google_wallpapers",
     "label": "Wallpapers",
     "source": "local:google_wallpapers.png",
-    "scale": 0.62,
     "packages": [
       "com.google.android.apps.wallpaper"
     ]
@@ -1628,9 +1611,16 @@
     "id": "glassify",
     "label": "Glassify",
     "source": "local:glassify.png",
-    "scale": 0.64,
     "packages": [
       "com.mahmoudzadah.glassifywidgets"
+    ]
+  },
+  {
+    "id": "samsung_gaming_hub",
+    "label": "Gaming Hub",
+    "source": "local:samsung_gaming_hub.png",
+    "packages": [
+      "com.samsung.android.game.gamehome"
     ]
   }
 ]

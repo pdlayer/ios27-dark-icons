@@ -161,22 +161,20 @@ def adapt_dark_achromatic(glyph: Image.Image) -> tuple[Image.Image, bool]:
 
 
 def compute_optical_scale(glyph: Image.Image) -> float:
-    """Compute balanced optical scale (0.56..0.64) based on glyph fill ratio."""
+    """Compute area-equalized optical scale (0.49..0.59) so dense and sparse glyphs share uniform visual weight."""
     w, h = glyph.size
     px = glyph.load()
     opaque = 0
-    total = w * h
     for y in range(h):
         for x in range(w):
             if px[x, y][3] > 64:
                 opaque += 1
-    fill_ratio = opaque / max(1, total)
-    if fill_ratio > 0.62:
-        return 0.56
-    if fill_ratio < 0.30:
-        return 0.64
-    t = (0.62 - fill_ratio) / (0.62 - 0.30)
-    return 0.56 + 0.08 * t
+    fill_ratio = opaque / max(1, w * h)
+    aspect = min(w, h) / max(1, max(w, h))
+    effective_fill = max(0.16, fill_ratio * aspect)
+    target_area = 0.195
+    raw_scale = math.sqrt(target_area / effective_fill)
+    return max(0.49, min(0.59, raw_scale))
 
 
 def strip_kaspi_white(img: Image.Image) -> Image.Image:
