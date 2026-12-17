@@ -109,6 +109,9 @@
     "source": "dashboard-icons:discord",
     "packages": [
       "com.discord"
+    ],
+    "components": [
+      "ComponentInfo{com.discord/com.discord.main.MainDefault}"
     ]
   },
   {
@@ -118,6 +121,9 @@
     "packages": [
       "com.zhiliaoapp.musically",
       "com.ss.android.ugc.trill"
+    ],
+    "components": [
+      "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}"
     ]
   },
   {
@@ -1299,23 +1305,332 @@
       "org.lichess.mobileapp"
     ]
   },
-  {"id": "proton_authenticator", "label": "Proton Auth", "source": "thesvg:proton-authenticator", "packages": ["proton.android.authenticator"]},
-  {"id": "samsung_browser", "label": "Samsung Internet", "source": "thesvg:samsung-browser", "packages": ["com.sec.android.app.sbrowser"]},
-  {"id": "samsung_wallet", "label": "Samsung Wallet", "source": "thesvg:samsung-pay", "packages": ["com.samsung.android.spay"]},
-  {"id": "gboard", "label": "Gboard", "source": "dashboard-icons:gboard", "packages": ["com.google.android.inputmethod.latin"]},
-  {"id": "exteragram", "label": "exteraGram", "source": "local:exteragram.svg", "packages": ["com.exteragram.messenger"]},
-  {"id": "halyk", "label": "Halyk", "source": "local:halyk.svg", "packages": ["kz.kkb.homebank"]},
-  {"id": "kernelsu", "label": "KernelSU", "source": "local:kernelsu.png", "packages": ["me.weishu.kernelsu"]},
-  {"id": "ios_phone", "label": "Phone", "source": "local:ios_phone.png", "full_bleed_ios": true, "packages": ["com.samsung.android.dialer", "com.google.android.dialer"]},
-  {"id": "ios_camera", "label": "Camera", "source": "local:ios_camera.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.camera", "com.google.android.GoogleCamera"]},
-  {"id": "ios_settings", "label": "Settings", "source": "local:ios_settings.png", "full_bleed_ios": true, "packages": ["com.android.settings"]},
-  {"id": "ios_weather", "label": "Weather", "source": "local:ios_weather.png", "full_bleed_ios": true, "packages": ["com.sec.android.daemonapp"]},
-  {"id": "ios_clock", "label": "Clock", "source": "local:ios_clock.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.clockpackage", "com.google.android.deskclock"]},
-  {"id": "ios_calculator", "label": "Calculator", "source": "local:ios_calculator.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.popupcalculator", "com.google.android.calculator"]},
-  {"id": "ios_notes", "label": "Notes", "source": "local:ios_notes.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.notes"]},
-  {"id": "ios_gallery", "label": "Gallery", "source": "local:ios_gallery.png", "full_bleed_ios": true, "packages": ["com.sec.android.gallery3d"]},
-  {"id": "ios_files", "label": "Files", "source": "local:ios_files.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.myfiles", "com.google.android.apps.nbu.files"]},
-  {"id": "ios_contacts", "label": "Contacts", "source": "local:ios_contacts.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.contacts"]},
-  {"id": "ios_voicenote", "label": "Voice Memos", "source": "local:ios_voicenote.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.voicenote"]},
-  {"id": "ios_reminders", "label": "Reminders", "source": "local:ios_reminders.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.reminder"]}
+  {
+    "id": "proton_authenticator",
+    "label": "Proton Auth",
+    "source": "thesvg:proton-authenticator",
+    "packages": [
+      "proton.android.authenticator"
+    ]
+  },
+  {
+    "id": "samsung_browser",
+    "label": "Samsung Internet",
+    "source": "local:samsung_browser.svg",
+    "packages": [
+      "com.sec.android.app.sbrowser"
+    ],
+    "scale": 0.66
+  },
+  {
+    "id": "samsung_wallet",
+    "label": "Samsung Wallet",
+    "source": "local:samsung_wallet.png",
+    "packages": [
+      "com.samsung.android.spay"
+    ],
+    "scale": 0.6
+  },
+  {
+    "id": "gboard",
+    "label": "Gboard",
+    "source": "dashboard-icons:gboard",
+    "packages": [
+      "com.google.android.inputmethod.latin"
+    ]
+  },
+  {
+    "id": "exteragram",
+    "label": "exteraGram",
+    "source": "local:exteragram.svg",
+    "packages": [
+      "com.exteragram.messenger"
+    ],
+    "scale": 0.48,
+    "components": [
+      "ComponentInfo{com.exteragram.messenger/org.telegram.ui.LaunchActivity}"
+    ]
+  },
+  {
+    "id": "halyk",
+    "label": "Halyk",
+    "source": "local:halyk.svg",
+    "packages": [
+      "kz.kkb.homebank"
+    ]
+  },
+  {
+    "id": "kernelsu",
+    "label": "KernelSU",
+    "source": "local:kernelsu.png",
+    "packages": [
+      "me.weishu.kernelsu"
+    ]
+  },
+  {
+    "id": "ios_phone",
+    "label": "Phone",
+    "source": "local:ios_phone.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.samsung.android.dialer",
+      "com.google.android.dialer"
+    ]
+  },
+  {
+    "id": "ios_camera",
+    "label": "Camera",
+    "source": "local:ios_camera.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.app.camera",
+      "com.google.android.GoogleCamera"
+    ]
+  },
+  {
+    "id": "ios_settings",
+    "label": "Settings",
+    "source": "local:ios_settings.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.android.settings"
+    ]
+  },
+  {
+    "id": "ios_weather",
+    "label": "Weather",
+    "source": "local:ios_weather.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.daemonapp"
+    ]
+  },
+  {
+    "id": "ios_clock",
+    "label": "Clock",
+    "source": "local:ios_clock.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.app.clockpackage",
+      "com.google.android.deskclock"
+    ]
+  },
+  {
+    "id": "ios_calculator",
+    "label": "Calculator",
+    "source": "local:ios_calculator.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.app.popupcalculator",
+      "com.google.android.calculator"
+    ]
+  },
+  {
+    "id": "ios_notes",
+    "label": "Notes",
+    "source": "local:ios_notes.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.samsung.android.app.notes"
+    ]
+  },
+  {
+    "id": "ios_gallery",
+    "label": "Gallery",
+    "source": "local:ios_gallery.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.gallery3d"
+    ]
+  },
+  {
+    "id": "ios_files",
+    "label": "Files",
+    "source": "local:ios_files.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.app.myfiles",
+      "com.google.android.apps.nbu.files"
+    ]
+  },
+  {
+    "id": "ios_contacts",
+    "label": "Contacts",
+    "source": "local:ios_contacts.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.samsung.android.app.contacts"
+    ]
+  },
+  {
+    "id": "ios_voicenote",
+    "label": "Voice Memos",
+    "source": "local:ios_voicenote.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.sec.android.app.voicenote"
+    ]
+  },
+  {
+    "id": "ios_reminders",
+    "label": "Reminders",
+    "source": "local:ios_reminders.png",
+    "full_bleed_ios": true,
+    "packages": [
+      "com.samsung.android.app.reminder"
+    ]
+  },
+  {
+    "id": "galaxy_store",
+    "label": "Galaxy Store",
+    "source": "local:galaxy_store.svg",
+    "scale": 0.58,
+    "packages": [
+      "com.sec.android.app.samsungapps"
+    ]
+  },
+  {
+    "id": "mt_manager",
+    "label": "MT Manager",
+    "source": "local:mt_manager.svg",
+    "scale": 0.62,
+    "packages": [
+      "bin.mt.plus"
+    ]
+  },
+  {
+    "id": "shizuku",
+    "label": "Shizuku",
+    "source": "local:shizuku.png",
+    "scale": 0.56,
+    "packages": [
+      "moe.shizuku.privileged.api"
+    ]
+  },
+  {
+    "id": "altel",
+    "label": "Altel",
+    "source": "local:altel.png",
+    "scale": 0.56,
+    "packages": [
+      "kz.altel.app"
+    ]
+  },
+  {
+    "id": "adblock_sbrowser",
+    "label": "AdBlock Plus",
+    "source": "thesvg:adblock-plus",
+    "scale": 0.6,
+    "packages": [
+      "com.betafish.adblocksbrowser"
+    ]
+  },
+  {
+    "id": "morphe",
+    "label": "Morphe",
+    "source": "local:morphe.svg",
+    "scale": 0.56,
+    "packages": [
+      "app.morphe.manager"
+    ]
+  },
+  {
+    "id": "dfroot",
+    "label": "DFRoot",
+    "source": "local:dfroot.svg",
+    "scale": 0.6,
+    "packages": [
+      "df.root"
+    ]
+  },
+  {
+    "id": "idroid",
+    "label": "iDroid",
+    "source": "local:idroid.svg",
+    "scale": 0.62,
+    "packages": [
+      "dev.idroid.panel"
+    ]
+  },
+  {
+    "id": "good_lock",
+    "label": "Good Lock",
+    "source": "local:good_lock.png",
+    "scale": 0.58,
+    "packages": [
+      "com.samsung.android.goodlock"
+    ]
+  },
+  {
+    "id": "theme_park",
+    "label": "Theme Park",
+    "source": "local:theme_park.png",
+    "scale": 0.64,
+    "packages": [
+      "com.samsung.android.themedesigner"
+    ]
+  },
+  {
+    "id": "keys_cafe",
+    "label": "Keys Cafe",
+    "source": "local:keys_cafe.png",
+    "scale": 0.62,
+    "packages": [
+      "com.samsung.android.keyscafe"
+    ]
+  },
+  {
+    "id": "sound_assistant",
+    "label": "Sound Assistant",
+    "source": "local:sound_assistant.png",
+    "scale": 0.6,
+    "packages": [
+      "com.samsung.android.soundassistant"
+    ]
+  },
+  {
+    "id": "kwgt",
+    "label": "KWGT",
+    "source": "local:kwgt.png",
+    "scale": 0.58,
+    "packages": [
+      "org.kustom.widget"
+    ]
+  },
+  {
+    "id": "steam_chat",
+    "label": "Steam Chat",
+    "source": "local:steam_chat.png",
+    "scale": 0.58,
+    "packages": [
+      "com.valvesoftware.android.steam.friendsui"
+    ]
+  },
+  {
+    "id": "brawl_stars",
+    "label": "Brawl Stars",
+    "source": "local:brawl_stars.png",
+    "scale": 0.62,
+    "packages": [
+      "com.supercell.brawlstars"
+    ]
+  },
+  {
+    "id": "google_wallpapers",
+    "label": "Wallpapers",
+    "source": "local:google_wallpapers.png",
+    "scale": 0.6,
+    "packages": [
+      "com.google.android.apps.wallpaper"
+    ]
+  },
+  {
+    "id": "glassify",
+    "label": "Glassify",
+    "source": "local:glassify.png",
+    "scale": 0.64,
+    "packages": [
+      "com.mahmoudzadah.glassifywidgets"
+    ]
+  }
 ]

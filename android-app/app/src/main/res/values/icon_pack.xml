@@ -182,6 +182,23 @@
         <item>ios_contacts</item>
         <item>ios_voicenote</item>
         <item>ios_reminders</item>
+        <item>galaxy_store</item>
+        <item>mt_manager</item>
+        <item>shizuku</item>
+        <item>altel</item>
+        <item>adblock_sbrowser</item>
+        <item>morphe</item>
+        <item>dfroot</item>
+        <item>idroid</item>
+        <item>good_lock</item>
+        <item>theme_park</item>
+        <item>keys_cafe</item>
+        <item>sound_assistant</item>
+        <item>kwgt</item>
+        <item>steam_chat</item>
+        <item>brawl_stars</item>
+        <item>google_wallpapers</item>
+        <item>glassify</item>
         <item>bugdroid_default</item>
     </string-array>
 </resources>

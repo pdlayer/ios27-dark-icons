@@ -18,34 +18,30 @@ OUT_FILE = ROOT / "assets" / "device_components.json"
 
 def main() -> None:
     out = subprocess.run(
-        ["adb", "shell", "cmd package query-activities -a android.intent.action.MAIN -c android.intent.category.LAUNCHER"],
+        ["adb", "shell", "cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER"],
         capture_output=True,
         text=True,
         check=True,
     ).stdout
 
     components: dict[str, list[str]] = {}
-    current_pkg: str | None = None
     for line in out.splitlines():
         line = line.strip()
-        m_pkg = re.match(r"packageName=(\S+)", line)
-        if m_pkg:
-            current_pkg = m_pkg.group(1)
+        m = re.match(r"^([a-zA-Z0-9._]+)/([a-zA-Z0-9._$]+)$", line)
+        if not m:
             continue
-        m_name = re.match(r"name=(\S+)", line)
-        if m_name and current_pkg:
-            act = m_name.group(1)
-            if act.startswith("."):
-                act = current_pkg + act
-            comp = f"ComponentInfo{{{current_pkg}/{act}}}"
-            components.setdefault(current_pkg, [])
-            if comp not in components[current_pkg]:
-                components[current_pkg].append(comp)
-            current_pkg = None
+        pkg, act = m.group(1), m.group(2)
+        if act.startswith("."):
+            act = pkg + act
+        comp = f"ComponentInfo{{{pkg}/{act}}}"
+        components.setdefault(pkg, [])
+        if comp not in components[pkg]:
+            components[pkg].append(comp)
 
+    sorted_components = {pkg: sorted(comps) for pkg, comps in sorted(components.items())}
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    OUT_FILE.write_text(json.dumps(components, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Saved {len(components)} package ComponentInfo mappings to {OUT_FILE}")
+    OUT_FILE.write_text(json.dumps(sorted_components, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Saved {len(sorted_components)} package ComponentInfo mappings to {OUT_FILE}")
 
 
 if __name__ == "__main__":

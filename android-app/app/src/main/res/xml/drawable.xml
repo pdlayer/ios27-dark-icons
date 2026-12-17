@@ -182,5 +182,22 @@
     <item drawable="ios_contacts" />
     <item drawable="ios_voicenote" />
     <item drawable="ios_reminders" />
+    <item drawable="galaxy_store" />
+    <item drawable="mt_manager" />
+    <item drawable="shizuku" />
+    <item drawable="altel" />
+    <item drawable="adblock_sbrowser" />
+    <item drawable="morphe" />
+    <item drawable="dfroot" />
+    <item drawable="idroid" />
+    <item drawable="good_lock" />
+    <item drawable="theme_park" />
+    <item drawable="keys_cafe" />
+    <item drawable="sound_assistant" />
+    <item drawable="kwgt" />
+    <item drawable="steam_chat" />
+    <item drawable="brawl_stars" />
+    <item drawable="google_wallpapers" />
+    <item drawable="glassify" />
     <item drawable="bugdroid_default" />
 </resources>

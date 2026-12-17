@@ -162,5 +162,6 @@
   "samsung_browser": "thesvg:samsung-browser",
   "samsung_wallet": "thesvg:samsung-pay",
   "proton_authenticator": "thesvg:proton-authenticator",
-  "gboard": "dashboard-icons:gboard"
+  "gboard": "dashboard-icons:gboard",
+  "adblock_sbrowser": "thesvg:adblock-plus"
 }

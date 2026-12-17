@@ -312,6 +312,10 @@ def write_android_xmls(catalog: list[dict]) -> None:
         '    <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="calendar_" />',
         '    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />',
         "",
+        "    <!-- Static Calendar Fallbacks (for launchers/Theme Park ignoring <calendar>) -->",
+        '    <item component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" drawable="calendar_17" />',
+        '    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_17" />',
+        "",
         "    <!-- Themed Apps -->",
     ]
 
@@ -322,13 +326,23 @@ def write_android_xmls(catalog: list[dict]) -> None:
         icon_id = entry["id"]
         dr_lines.append(f'    <item drawable="{escape(icon_id)}" />')
         ip_lines.append(f"        <item>{escape(icon_id)}</item>")
+        emitted: set[str] = set()
         for pkg in entry.get("packages", []):
             comps = device_comps.get(pkg, [])
             if comps:
                 for comp in comps:
-                    af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
+                    if comp not in emitted:
+                        emitted.add(comp)
+                        af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
             else:
-                af_lines.append(f'    <item component="ComponentInfo{{{escape(pkg)}/{escape(pkg)}.MainActivity}}" drawable="{escape(icon_id)}" />')
+                comp = f"ComponentInfo{{{pkg}/{pkg}.MainActivity}}"
+                if comp not in emitted:
+                    emitted.add(comp)
+                    af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
+        for comp in entry.get("components", []):
+            if comp not in emitted:
+                emitted.add(comp)
+                af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
 
     # System / iconless placeholder mapping (e.g. CorePatch)
     for comp in device_comps.get("org.lsposed.corepatch", []):
