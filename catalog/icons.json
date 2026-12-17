@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "google",
+    "label": "Google",
+    "source": "thesvg:google",
+    "packages": [
+      "com.google.android.googlequicksearchbox"
+    ]
+  },
+  {
+    "id": "google_maps",
+    "label": "Google Maps",
+    "source": "url:https://upload.wikimedia.org/wikipedia/commons/a/a3/Google_Maps_icon_%282026%29.svg",
+    "packages": [
+      "com.google.android.apps.maps"
+    ]
+  },
+  {
+    "id": "gmail",
+    "label": "Gmail",
+    "source": "thesvg:gmail-2026",
+    "packages": [
+      "com.google.android.gm"
+    ]
+  },
+  {
+    "id": "google_photos",
+    "label": "Google Photos",
+    "source": "local:google_photos.svg",
+    "packages": [
+      "com.google.android.apps.photos"
+    ]
+  },
+  {
+    "id": "google_drive",
+    "label": "Google Drive",
+    "source": "thesvg:google-drive-2026",
+    "packages": [
+      "com.google.android.apps.docs"
+    ]
+  },
+  {
+    "id": "google_docs",
+    "label": "Google Docs",
+    "source": "thesvg:google-docs-2026",
+    "packages": [
+      "com.google.android.apps.docs.editors.docs"
+    ]
+  },
+  {
+    "id": "google_play",
+    "label": "Google Play",
+    "source": "thesvg:google-play",
+    "packages": [
+      "com.android.vending"
+    ]
+  },
+  {
+    "id": "google_wallet",
+    "label": "Google Wallet",
+    "source": "dashboard-icons:google-wallet",
+    "packages": [
+      "com.google.android.apps.walletnfcrel"
+    ]
+  },
+  {
+    "id": "google_gemini",
+    "label": "Gemini",
+    "source": "dashboard-icons:google-gemini",
+    "packages": [
+      "com.google.android.apps.bard"
+    ]
+  },
+  {
+    "id": "google_messages",
+    "label": "Messages",
+    "source": "dashboard-icons:google-messages",
+    "packages": [
+      "com.google.android.apps.messaging"
+    ]
+  },
+  {
+    "id": "google_meet",
+    "label": "Meet",
+    "source": "thesvg:google-meet-2026",
+    "packages": [
+      "com.google.android.apps.tachyon"
+    ]
+  },
+  {
+    "id": "youtube",
+    "label": "YouTube",
+    "source": "dashboard-icons:youtube",
+    "packages": [
+      "com.google.android.youtube"
+    ]
+  },
+  {
+    "id": "youtube_music",
+    "label": "YT Music",
+    "source": "dashboard-icons:youtube-music",
+    "packages": [
+      "com.google.android.apps.youtube.music"
+    ]
+  },
+  {
+    "id": "discord",
+    "label": "Discord",
+    "source": "dashboard-icons:discord",
+    "packages": [
+      "com.discord"
+    ]
+  },
+  {
+    "id": "tiktok",
+    "label": "TikTok",
+    "source": "dashboard-icons:tiktok-light",
+    "packages": [
+      "com.zhiliaoapp.musically",
+      "com.ss.android.ugc.trill"
+    ]
+  },
+  {
+    "id": "whatsapp",
+    "label": "WhatsApp",
+    "source": "local:whatsapp.svg",
+    "packages": [
+      "com.whatsapp"
+    ]
+  },
+  {
+    "id": "telegram",
+    "label": "Telegram",
+    "source": "thesvg:telegram",
+    "packages": [
+      "org.telegram.messenger",
+      "org.telegram.messenger.web"
+    ]
+  },
+  {
+    "id": "spotify",
+    "label": "Spotify",
+    "source": "dashboard-icons:spotify",
+    "packages": [
+      "com.spotify.music"
+    ]
+  },
+  {
+    "id": "instagram",
+    "label": "Instagram",
+    "source": "local:instagram.svg",
+    "packages": [
+      "com.instagram.android"
+    ]
+  },
+  {
+    "id": "reddit",
+    "label": "Reddit",
+    "source": "thesvg:reddit",
+    "packages": [
+      "com.reddit.frontpage"
+    ]
+  },
+  {
+    "id": "twitch",
+    "label": "Twitch",
+    "source": "thesvg:twitch",
+    "packages": [
+      "tv.twitch.android.app"
+    ]
+  },
+  {
+    "id": "proton_mail",
+    "label": "Proton Mail",
+    "source": "dashboard-icons:proton-mail",
+    "packages": [
+      "ch.protonmail.android"
+    ]
+  },
+  {
+    "id": "proton_vpn",
+    "label": "Proton VPN",
+    "source": "dashboard-icons:proton-vpn",
+    "packages": [
+      "ch.protonvpn.android"
+    ]
+  },
+  {
+    "id": "proton_pass",
+    "label": "Proton Pass",
+    "source": "dashboard-icons:proton-pass",
+    "packages": [
+      "proton.android.pass"
+    ]
+  },
+  {
+    "id": "github",
+    "label": "GitHub",
+    "source": "dashboard-icons:github-light",
+    "packages": [
+      "com.github.android"
+    ]
+  },
+  {
+    "id": "chatgpt",
+    "label": "ChatGPT",
+    "source": "dashboard-icons:openai-light",
+    "packages": [
+      "com.openai.chatgpt"
+    ]
+  },
+  {
+    "id": "deepseek",
+    "label": "DeepSeek",
+    "source": "dashboard-icons:deepseek",
+    "packages": [
+      "com.deepseek.chat"
+    ]
+  },
+  {
+    "id": "steam",
+    "label": "Steam",
+    "source": "dashboard-icons:steam",
+    "packages": [
+      "com.valvesoftware.android.steam.community"
+    ]
+  },
+  {
+    "id": "roblox",
+    "label": "Roblox",
+    "source": "dashboard-icons:roblox-icon-light",
+    "packages": [
+      "com.roblox.client",
+      "com.roblox.client.samsunggalaxy"
+    ]
+  },
+  {
+    "id": "yandex",
+    "label": "Yandex",
+    "source": "selfhst:yandex",
+    "packages": [
+      "ru.yandex.searchplugin"
+    ]
+  },
+  {
+    "id": "kaspi",
+    "label": "Kaspi.kz",
+    "source": "local:kz.kaspi.mobile.jpg",
+    "packages": [
+      "kz.kaspi.mobile"
+    ],
+    "scale": 0.62
+  },
+  {
+    "id": "google_sheets",
+    "label": "Sheets",
+    "source": "thesvg:google-sheets-2026",
+    "packages": [
+      "com.google.android.apps.docs.editors.sheets"
+    ]
+  },
+  {
+    "id": "google_slides",
+    "label": "Slides",
+    "source": "thesvg:google-slides-2026",
+    "packages": [
+      "com.google.android.apps.docs.editors.slides"
+    ]
+  },
+  {
+    "id": "google_keep",
+    "label": "Keep",
+    "source": "thesvg:google-keep-2026",
+    "packages": [
+      "com.google.android.keep"
+    ]
+  },
+  {
+    "id": "google_translate",
+    "label": "Translate",
+    "source": "thesvg:google-translate-2026",
+    "packages": [
+      "com.google.android.apps.translate"
+    ]
+  },
+  {
+    "id": "google_chat",
+    "label": "Google Chat",
+    "source": "thesvg:google-chat-2026",
+    "packages": [
+      "com.google.android.apps.dynamite"
+    ]
+  },
+  {
+    "id": "chrome",
+    "label": "Chrome",
+    "source": "thesvg:chrome",
+    "packages": [
+      "com.android.chrome"
+    ]
+  },
+  {
+    "id": "firefox",
+    "label": "Firefox",
+    "source": "thesvg:firefox",
+    "packages": [
+      "org.mozilla.firefox"
+    ]
+  },
+  {
+    "id": "brave",
+    "label": "Brave",
+    "source": "thesvg:brave",
+    "packages": [
+      "com.brave.browser"
+    ]
+  },
+  {
+    "id": "edge",
+    "label": "Edge",
+    "source": "thesvg:edge",
+    "packages": [
+      "com.microsoft.emmx"
+    ]
+  },
+  {
+    "id": "x",
+    "label": "X",
+    "source": "thesvg:x",
+    "packages": [
+      "com.twitter.android"
+    ]
+  },
+  {
+    "id": "bluesky",
+    "label": "Bluesky",
+    "source": "thesvg:bluesky",
+    "packages": [
+      "xyz.blueskyweb.app"
+    ]
+  },
+  {
+    "id": "threads",
+    "label": "Threads",
+    "source": "thesvg:threads",
+    "packages": [
+      "com.instagram.barcelona"
+    ]
+  },
+  {
+    "id": "snapchat",
+    "label": "Snapchat",
+    "source": "local:snapchat.svg",
+    "packages": [
+      "com.snapchat.android"
+    ]
+  },
+  {
+    "id": "signal",
+    "label": "Signal",
+    "source": "thesvg:signal",
+    "packages": [
+      "org.thoughtcrime.securesms"
+    ]
+  },
+  {
+    "id": "pinterest",
+    "label": "Pinterest",
+    "source": "thesvg:pinterest",
+    "packages": [
+      "com.pinterest"
+    ]
+  },
+  {
+    "id": "linkedin",
+    "label": "LinkedIn",
+    "source": "thesvg:linkedin",
+    "packages": [
+      "com.linkedin.android"
+    ]
+  },
+  {
+    "id": "viber",
+    "label": "Viber",
+    "source": "thesvg:viber",
+    "packages": [
+      "com.viber.voip"
+    ]
+  },
+  {
+    "id": "netflix",
+    "label": "Netflix",
+    "source": "thesvg:netflix",
+    "packages": [
+      "com.netflix.mediaclient"
+    ]
+  },
+  {
+    "id": "soundcloud",
+    "label": "SoundCloud",
+    "source": "thesvg:soundcloud",
+    "packages": [
+      "com.soundcloud.android"
+    ]
+  },
+  {
+    "id": "shazam",
+    "label": "Shazam",
+    "source": "thesvg:shazam",
+    "packages": [
+      "com.shazam.android"
+    ]
+  },
+  {
+    "id": "vlc",
+    "label": "VLC",
+    "source": "url:https://upload.wikimedia.org/wikipedia/commons/e/e6/VLC_Icon.svg",
+    "packages": [
+      "org.videolan.vlc"
+    ]
+  },
+  {
+    "id": "claude",
+    "label": "Claude",
+    "source": "thesvg:claude",
+    "packages": [
+      "com.anthropic.claude"
+    ]
+  },
+  {
+    "id": "perplexity",
+    "label": "Perplexity",
+    "source": "thesvg:perplexity",
+    "packages": [
+      "ai.perplexity.app.android"
+    ]
+  },
+  {
+    "id": "obsidian",
+    "label": "Obsidian",
+    "source": "thesvg:obsidian",
+    "packages": [
+      "md.obsidian"
+    ]
+  },
+  {
+    "id": "notion",
+    "label": "Notion",
+    "source": "thesvg:notion",
+    "packages": [
+      "notion.id"
+    ]
+  },
+  {
+    "id": "bitwarden",
+    "label": "Bitwarden",
+    "source": "thesvg:bitwarden",
+    "packages": [
+      "com.x8bit.bitwarden"
+    ]
+  },
+  {
+    "id": "duolingo",
+    "label": "Duolingo",
+    "source": "thesvg:duolingo",
+    "packages": [
+      "com.duolingo"
+    ]
+  },
+  {
+    "id": "paypal",
+    "label": "PayPal",
+    "source": "thesvg:paypal",
+    "packages": [
+      "com.paypal.android.p2pmobile"
+    ]
+  },
+  {
+    "id": "ozon",
+    "label": "Ozon",
+    "source": "thesvg:ozon",
+    "packages": [
+      "ru.ozon.app.android"
+    ]
+  },
+  {
+    "id": "vk",
+    "label": "VK",
+    "source": "local:vk.svg",
+    "packages": [
+      "com.vkontakte.android"
+    ]
+  },
+  {
+    "id": "kinopoisk",
+    "label": "Kinopoisk",
+    "source": "thesvg:kinopoisk",
+    "packages": [
+      "ru.kinopoisk"
+    ]
+  },
+  {
+    "id": "rutube",
+    "label": "Rutube",
+    "source": "thesvg:rutube",
+    "packages": [
+      "ru.rutube.app"
+    ]
+  },
+  {
+    "id": "termux",
+    "label": "Termux",
+    "source": "local:termux.svg",
+    "packages": [
+      "com.termux"
+    ]
+  },
+  {
+    "id": "magisk",
+    "label": "Magisk",
+    "source": "thesvg:magisk",
+    "packages": [
+      "com.topjohnwu.magisk"
+    ]
+  },
+  {
+    "id": "f_droid",
+    "label": "F-Droid",
+    "source": "thesvg:f-droid",
+    "packages": [
+      "org.fdroid.fdroid"
+    ]
+  },
+  {
+    "id": "aegis",
+    "label": "Aegis",
+    "source": "thesvg:aegis-authenticator",
+    "packages": [
+      "com.beemdevelopment.aegis"
+    ]
+  },
+  {
+    "id": "adguard",
+    "label": "AdGuard",
+    "source": "thesvg:adguard",
+    "packages": [
+      "com.adguard.android"
+    ]
+  },
+  {
+    "id": "google_tasks",
+    "label": "Google Tasks",
+    "source": "thesvg:google-tasks-2026",
+    "packages": [
+      "com.google.android.apps.tasks"
+    ]
+  },
+  {
+    "id": "google_contacts",
+    "label": "Contacts",
+    "source": "dashboard-icons:google-contacts",
+    "packages": [
+      "com.google.android.contacts"
+    ]
+  },
+  {
+    "id": "google_news",
+    "label": "Google News",
+    "source": "dashboard-icons:google-news",
+    "packages": [
+      "com.google.android.apps.magazines"
+    ]
+  },
+  {
+    "id": "google_earth",
+    "label": "Google Earth",
+    "source": "thesvg:google-earth",
+    "packages": [
+      "com.google.earth"
+    ]
+  },
+  {
+    "id": "google_home",
+    "label": "Google Home",
+    "source": "thesvg:google-home",
+    "packages": [
+      "com.google.android.apps.chromecast.app"
+    ]
+  },
+  {
+    "id": "google_one",
+    "label": "Google One",
+    "source": "thesvg:google-one",
+    "packages": [
+      "com.google.android.apps.subscriptions.red"
+    ]
+  },
+  {
+    "id": "google_lens",
+    "label": "Google Lens",
+    "source": "thesvg:google-lens",
+    "packages": [
+      "com.google.ar.lens"
+    ]
+  },
+  {
+    "id": "google_fit",
+    "label": "Google Fit",
+    "source": "dashboard-icons:google-fit",
+    "packages": [
+      "com.google.android.apps.fitness"
+    ]
+  },
+  {
+    "id": "google_tv",
+    "label": "Google TV",
+    "source": "thesvg:google-tv",
+    "packages": [
+      "com.google.android.videos"
+    ]
+  },
+  {
+    "id": "google_classroom",
+    "label": "Classroom",
+    "source": "thesvg:google-classroom",
+    "packages": [
+      "com.google.android.apps.classroom"
+    ]
+  },
+  {
+    "id": "microsoft_outlook",
+    "label": "Outlook",
+    "source": "thesvg:microsoft-outlook",
+    "packages": [
+      "com.microsoft.office.outlook"
+    ]
+  },
+  {
+    "id": "microsoft_teams",
+    "label": "Teams",
+    "source": "thesvg:microsoft-teams",
+    "packages": [
+      "com.microsoft.teams"
+    ]
+  },
+  {
+    "id": "microsoft_onedrive",
+    "label": "OneDrive",
+    "source": "thesvg:microsoft-onedrive",
+    "packages": [
+      "com.microsoft.skydrive"
+    ]
+  },
+  {
+    "id": "microsoft_word",
+    "label": "Word",
+    "source": "thesvg:microsoft-word",
+    "packages": [
+      "com.microsoft.office.word"
+    ]
+  },
+  {
+    "id": "microsoft_excel",
+    "label": "Excel",
+    "source": "thesvg:microsoft-excel",
+    "packages": [
+      "com.microsoft.office.excel"
+    ]
+  },
+  {
+    "id": "microsoft_powerpoint",
+    "label": "PowerPoint",
+    "source": "thesvg:microsoft-powerpoint",
+    "packages": [
+      "com.microsoft.office.powerpoint"
+    ]
+  },
+  {
+    "id": "microsoft_onenote",
+    "label": "OneNote",
+    "source": "thesvg:microsoft-onenote",
+    "packages": [
+      "com.microsoft.office.onenote"
+    ]
+  },
+  {
+    "id": "microsoft_copilot",
+    "label": "Copilot",
+    "source": "thesvg:microsoft-copilot",
+    "packages": [
+      "com.microsoft.copilot"
+    ]
+  },
+  {
+    "id": "bing",
+    "label": "Bing",
+    "source": "thesvg:bing",
+    "packages": [
+      "com.microsoft.bing"
+    ]
+  },
+  {
+    "id": "opera",
+    "label": "Opera",
+    "source": "thesvg:opera",
+    "packages": [
+      "com.opera.browser"
+    ]
+  },
+  {
+    "id": "opera_gx",
+    "label": "Opera GX",
+    "source": "thesvg:opera-gx",
+    "packages": [
+      "com.opera.gx"
+    ]
+  },
+  {
+    "id": "vivaldi",
+    "label": "Vivaldi",
+    "source": "thesvg:vivaldi",
+    "packages": [
+      "com.vivaldi.browser"
+    ]
+  },
+  {
+    "id": "tor_browser",
+    "label": "Tor Browser",
+    "source": "thesvg:tor-browser",
+    "packages": [
+      "org.torproject.torbrowser"
+    ]
+  },
+  {
+    "id": "duckduckgo",
+    "label": "DuckDuckGo",
+    "source": "thesvg:duckduckgo",
+    "packages": [
+      "com.duckduckgo.mobile.android"
+    ]
+  },
+  {
+    "id": "mullvad",
+    "label": "Mullvad VPN",
+    "source": "thesvg:mullvad",
+    "packages": [
+      "net.mullvad.mullvadvpn"
+    ]
+  },
+  {
+    "id": "nordvpn",
+    "label": "NordVPN",
+    "source": "thesvg:nordvpn",
+    "packages": [
+      "com.nordvpn.android"
+    ]
+  },
+  {
+    "id": "surfshark",
+    "label": "Surfshark",
+    "source": "thesvg:surfshark",
+    "packages": [
+      "com.surfshark.vpnclient.android"
+    ]
+  },
+  {
+    "id": "wireguard",
+    "label": "WireGuard",
+    "source": "thesvg:wireguard",
+    "packages": [
+      "com.wireguard.android"
+    ]
+  },
+  {
+    "id": "tailscale",
+    "label": "Tailscale",
+    "source": "thesvg:tailscale",
+    "packages": [
+      "com.tailscale.ipn"
+    ]
+  },
+  {
+    "id": "cloudflare",
+    "label": "1.1.1.1",
+    "source": "thesvg:cloudflare",
+    "packages": [
+      "com.cloudflare.onedotonedotonedotone"
+    ]
+  },
+  {
+    "id": "onepassword",
+    "label": "1Password",
+    "source": "thesvg:1password",
+    "packages": [
+      "com.onepassword.android"
+    ]
+  },
+  {
+    "id": "authy",
+    "label": "Authy",
+    "source": "thesvg:authy",
+    "packages": [
+      "com.authy.authy"
+    ]
+  },
+  {
+    "id": "nextcloud",
+    "label": "Nextcloud",
+    "source": "thesvg:nextcloud",
+    "packages": [
+      "com.nextcloud.client"
+    ]
+  },
+  {
+    "id": "proton_drive",
+    "label": "Proton Drive",
+    "source": "thesvg:proton-drive",
+    "packages": [
+      "me.proton.android.drive"
+    ]
+  },
+  {
+    "id": "proton_calendar",
+    "label": "Proton Calendar",
+    "source": "thesvg:proton-calendar",
+    "packages": [
+      "me.proton.android.calendar"
+    ]
+  },
+  {
+    "id": "facebook",
+    "label": "Facebook",
+    "source": "thesvg:facebook",
+    "packages": [
+      "com.facebook.katana"
+    ]
+  },
+  {
+    "id": "messenger",
+    "label": "Messenger",
+    "source": "thesvg:messenger",
+    "packages": [
+      "com.facebook.orca"
+    ]
+  },
+  {
+    "id": "mastodon",
+    "label": "Mastodon",
+    "source": "thesvg:mastodon",
+    "packages": [
+      "org.joinmastodon.android"
+    ]
+  },
+  {
+    "id": "tumblr",
+    "label": "Tumblr",
+    "source": "thesvg:tumblr",
+    "packages": [
+      "com.tumblr"
+    ]
+  },
+  {
+    "id": "medium",
+    "label": "Medium",
+    "source": "dashboard-icons:medium",
+    "packages": [
+      "com.medium.reader"
+    ]
+  },
+  {
+    "id": "patreon",
+    "label": "Patreon",
+    "source": "dashboard-icons:patreon",
+    "packages": [
+      "com.patreon.android"
+    ]
+  },
+  {
+    "id": "slack",
+    "label": "Slack",
+    "source": "thesvg:slack",
+    "packages": [
+      "com.Slack"
+    ]
+  },
+  {
+    "id": "zoom",
+    "label": "Zoom",
+    "source": "thesvg:zoom",
+    "packages": [
+      "us.zoom.videomeetings"
+    ]
+  },
+  {
+    "id": "element",
+    "label": "Element",
+    "source": "thesvg:element",
+    "packages": [
+      "im.vector.app"
+    ]
+  },
+  {
+    "id": "line",
+    "label": "LINE",
+    "source": "thesvg:line",
+    "packages": [
+      "jp.naver.line.android"
+    ]
+  },
+  {
+    "id": "wechat",
+    "label": "WeChat",
+    "source": "thesvg:wechat",
+    "packages": [
+      "com.tencent.mm"
+    ]
+  },
+  {
+    "id": "apple_music",
+    "label": "Apple Music",
+    "source": "thesvg:apple-music",
+    "packages": [
+      "com.apple.android.music"
+    ]
+  },
+  {
+    "id": "disney_plus",
+    "label": "Disney+",
+    "source": "dashboard-icons:disney-plus",
+    "packages": [
+      "com.disney.disneyplus"
+    ]
+  },
+  {
+    "id": "prime_video",
+    "label": "Prime Video",
+    "source": "local:prime_video.svg",
+    "packages": [
+      "com.amazon.avod.thirdpartyclient"
+    ]
+  },
+  {
+    "id": "crunchyroll",
+    "label": "Crunchyroll",
+    "source": "thesvg:crunchyroll",
+    "packages": [
+      "com.crunchyroll.crunchyroid"
+    ]
+  },
+  {
+    "id": "plex",
+    "label": "Plex",
+    "source": "thesvg:plex",
+    "packages": [
+      "com.plexapp.android"
+    ]
+  },
+  {
+    "id": "jellyfin",
+    "label": "Jellyfin",
+    "source": "thesvg:jellyfin",
+    "packages": [
+      "org.jellyfin.mobile"
+    ]
+  },
+  {
+    "id": "tidal",
+    "label": "TIDAL",
+    "source": "thesvg:tidal",
+    "packages": [
+      "com.aspiro.tidal"
+    ]
+  },
+  {
+    "id": "deezer",
+    "label": "Deezer",
+    "source": "thesvg:deezer",
+    "packages": [
+      "deezer.android.app"
+    ]
+  },
+  {
+    "id": "audible",
+    "label": "Audible",
+    "source": "thesvg:audible",
+    "packages": [
+      "com.audible.application"
+    ]
+  },
+  {
+    "id": "pocket_casts",
+    "label": "Pocket Casts",
+    "source": "thesvg:pocket-casts",
+    "packages": [
+      "au.com.shiftyjelly.pocketcasts"
+    ]
+  },
+  {
+    "id": "letterboxd",
+    "label": "Letterboxd",
+    "source": "local:letterboxd.svg",
+    "packages": [
+      "com.letterboxd.letterboxd"
+    ]
+  },
+  {
+    "id": "imdb",
+    "label": "IMDb",
+    "source": "thesvg:imdb",
+    "packages": [
+      "com.imdb.mobile"
+    ]
+  },
+  {
+    "id": "youtube_studio",
+    "label": "YT Studio",
+    "source": "thesvg:youtube-studio",
+    "packages": [
+      "com.google.android.apps.youtube.creator"
+    ]
+  },
+  {
+    "id": "stremio",
+    "label": "Stremio",
+    "source": "thesvg:stremio",
+    "packages": [
+      "com.stremio.one"
+    ]
+  },
+  {
+    "id": "kodi",
+    "label": "Kodi",
+    "source": "thesvg:kodi",
+    "packages": [
+      "org.xbmc.kodi"
+    ]
+  },
+  {
+    "id": "amazon",
+    "label": "Amazon",
+    "source": "local:amazon.svg",
+    "packages": [
+      "com.amazon.mShop.android.shopping"
+    ]
+  },
+  {
+    "id": "aliexpress",
+    "label": "AliExpress",
+    "source": "thesvg:aliexpress",
+    "packages": [
+      "com.alibaba.aliexpresshd"
+    ]
+  },
+  {
+    "id": "uber",
+    "label": "Uber",
+    "source": "thesvg:uber",
+    "packages": [
+      "com.ubercab"
+    ]
+  },
+  {
+    "id": "airbnb",
+    "label": "Airbnb",
+    "source": "url:https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/airbnb/default.svg",
+    "packages": [
+      "com.airbnb.android"
+    ]
+  },
+  {
+    "id": "strava",
+    "label": "Strava",
+    "source": "thesvg:strava",
+    "packages": [
+      "com.strava"
+    ]
+  },
+  {
+    "id": "revolut",
+    "label": "Revolut",
+    "source": "thesvg:revolut",
+    "packages": [
+      "com.revolut.revolut"
+    ]
+  },
+  {
+    "id": "wise",
+    "label": "Wise",
+    "source": "thesvg:wise",
+    "packages": [
+      "com.transferwise.android"
+    ]
+  },
+  {
+    "id": "coinbase",
+    "label": "Coinbase",
+    "source": "thesvg:coinbase",
+    "packages": [
+      "com.coinbase.android"
+    ]
+  },
+  {
+    "id": "binance",
+    "label": "Binance",
+    "source": "thesvg:binance",
+    "packages": [
+      "com.binance.dev"
+    ]
+  },
+  {
+    "id": "metamask",
+    "label": "MetaMask",
+    "source": "url:https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/metamask/default.svg",
+    "packages": [
+      "io.metamask"
+    ]
+  },
+  {
+    "id": "trust_wallet",
+    "label": "Trust Wallet",
+    "source": "thesvg:trust-wallet",
+    "packages": [
+      "com.wallet.crypto.trustapp"
+    ]
+  },
+  {
+    "id": "tradingview",
+    "label": "TradingView",
+    "source": "local:tradingview.svg",
+    "packages": [
+      "com.tradingview.tradingviewapp"
+    ]
+  },
+  {
+    "id": "wolt",
+    "label": "Wolt",
+    "source": "thesvg:wolt",
+    "packages": [
+      "com.wolt.android"
+    ]
+  },
+  {
+    "id": "figma",
+    "label": "Figma",
+    "source": "thesvg:figma",
+    "packages": [
+      "com.figma.mirror"
+    ]
+  },
+  {
+    "id": "canva",
+    "label": "Canva",
+    "source": "thesvg:canva",
+    "packages": [
+      "com.canva.editor"
+    ]
+  },
+  {
+    "id": "lightroom",
+    "label": "Lightroom",
+    "source": "thesvg:lightroom",
+    "packages": [
+      "com.adobe.lrmobile"
+    ]
+  },
+  {
+    "id": "trello",
+    "label": "Trello",
+    "source": "thesvg:trello",
+    "packages": [
+      "com.trello"
+    ]
+  },
+  {
+    "id": "asana",
+    "label": "Asana",
+    "source": "thesvg:asana",
+    "packages": [
+      "com.asana.app"
+    ]
+  },
+  {
+    "id": "jira",
+    "label": "Jira",
+    "source": "thesvg:jira",
+    "packages": [
+      "com.atlassian.android.jira.core"
+    ]
+  },
+  {
+    "id": "todoist",
+    "label": "Todoist",
+    "source": "thesvg:todoist",
+    "packages": [
+      "com.todoist"
+    ]
+  },
+  {
+    "id": "evernote",
+    "label": "Evernote",
+    "source": "thesvg:evernote",
+    "packages": [
+      "com.evernote"
+    ]
+  },
+  {
+    "id": "dropbox",
+    "label": "Dropbox",
+    "source": "thesvg:dropbox",
+    "packages": [
+      "com.dropbox.android"
+    ]
+  },
+  {
+    "id": "mega",
+    "label": "MEGA",
+    "source": "thesvg:mega",
+    "packages": [
+      "mega.privacy.android.app"
+    ]
+  },
+  {
+    "id": "ticktick",
+    "label": "TickTick",
+    "source": "thesvg:ticktick",
+    "packages": [
+      "com.ticktick.task"
+    ]
+  },
+  {
+    "id": "anki",
+    "label": "AnkiDroid",
+    "source": "thesvg:anki",
+    "packages": [
+      "com.ichi2.anki"
+    ]
+  },
+  {
+    "id": "udemy",
+    "label": "Udemy",
+    "source": "thesvg:udemy",
+    "packages": [
+      "com.udemy.android"
+    ]
+  },
+  {
+    "id": "grammarly",
+    "label": "Grammarly",
+    "source": "thesvg:grammarly",
+    "packages": [
+      "com.grammarly.android.keyboard"
+    ]
+  },
+  {
+    "id": "termius",
+    "label": "Termius",
+    "source": "thesvg:termius",
+    "packages": [
+      "com.server.auditor.ssh.client"
+    ]
+  },
+  {
+    "id": "home_assistant",
+    "label": "Home Assistant",
+    "source": "thesvg:home-assistant",
+    "packages": [
+      "io.homeassistant.companion.android"
+    ]
+  },
+  {
+    "id": "syncthing",
+    "label": "Syncthing",
+    "source": "thesvg:syncthing",
+    "packages": [
+      "com.nutomic.syncthingandroid"
+    ]
+  },
+  {
+    "id": "minecraft",
+    "label": "Minecraft",
+    "source": "dashboard-icons:minecraft",
+    "packages": [
+      "com.mojang.minecraftpe"
+    ]
+  },
+  {
+    "id": "chess_com",
+    "label": "Chess.com",
+    "source": "dashboard-icons:chess",
+    "packages": [
+      "com.chess"
+    ]
+  },
+  {
+    "id": "lichess",
+    "label": "Lichess",
+    "source": "thesvg:lichess",
+    "packages": [
+      "org.lichess.mobileapp"
+    ]
+  }
+]

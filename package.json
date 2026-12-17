@@ -1,0 +1,16 @@
+{
+  "name": "ios27-dark-icons",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "svgo": "^4.1.0"
+  }
+}

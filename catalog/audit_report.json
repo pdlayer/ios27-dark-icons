@@ -1,0 +1,39 @@
+{
+  "total_device_apps": 67,
+  "themed_count": 61,
+  "override_count": 1,
+  "lifted_dark_glyph_count": 1,
+  "needs_manual_count": 6,
+  "needs_manual": [
+    {
+      "package": "com.android.vending",
+      "label": "Google Play",
+      "reason": "full_bleed_foreground"
+    },
+    {
+      "package": "com.samsung.android.calendar",
+      "label": "Календарь",
+      "reason": "full_bleed_foreground"
+    },
+    {
+      "package": "com.glass.ios27tilt",
+      "label": "i launcher",
+      "reason": "legacy_non_adaptive"
+    },
+    {
+      "package": "com.mahmoudzadah.glassifywidgets",
+      "label": "Glassify",
+      "reason": "full_bleed_foreground"
+    },
+    {
+      "package": "kz.kkb.homebank",
+      "label": "Halyk",
+      "reason": "full_bleed_foreground"
+    },
+    {
+      "package": "proton.android.authenticator",
+      "label": "Proton Authenticator",
+      "reason": "full_bleed_foreground"
+    }
+  ]
+}

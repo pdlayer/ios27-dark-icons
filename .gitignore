@@ -1,0 +1,8 @@
+node_modules/
+.toolchain/
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.apk
+output/apk/

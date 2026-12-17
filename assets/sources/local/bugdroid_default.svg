@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bgGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <!-- Subtle blueprint grid -->
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="url(#grid)"/>
+  <circle cx="128" cy="128" r="96" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- Antennas -->
+  <line x1="94" y1="48" x2="108" y2="72" stroke="#4ADE80" stroke-width="8" stroke-linecap="round"/>
+  <line x1="162" y1="48" x2="148" y2="72" stroke="#4ADE80" stroke-width="8" stroke-linecap="round"/>
+  <!-- Head -->
+  <path d="M 76 106 A 52 48 0 0 1 180 106 Z" fill="url(#bgGreen)"/>
+  <!-- Eyes -->
+  <circle cx="105" cy="86" r="6" fill="#18181B"/>
+  <circle cx="151" cy="86" r="6" fill="#18181B"/>
+  <!-- Body -->
+  <path d="M 76 114 H 180 V 170 A 14 14 0 0 1 166 184 H 90 A 14 14 0 0 1 76 170 Z" fill="url(#bgGreen)"/>
+  <!-- Arms -->
+  <rect x="46" y="114" width="22" height="58" rx="11" fill="url(#bgGreen)"/>
+  <rect x="188" y="114" width="22" height="58" rx="11" fill="url(#bgGreen)"/>
+  <!-- Legs (cleanly extending from bottom of body) -->
+  <rect x="94" y="176" width="22" height="44" rx="11" fill="url(#bgGreen)"/>
+  <rect x="140" y="176" width="22" height="44" rx="11" fill="url(#bgGreen)"/>
+</svg>

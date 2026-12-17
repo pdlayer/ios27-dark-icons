@@ -1,0 +1,266 @@
+{
+  "com.android.settings": [
+    "ComponentInfo{com.android.settings/com.android.settings.SettingsApplication}",
+    "ComponentInfo{com.android.settings/com.android.vending.AssetBrowserActivity}"
+  ],
+  "com.android.vending": [
+    "ComponentInfo{com.android.vending/com.google.android.finsky.application.classic.ClassicApplication}",
+    "ComponentInfo{com.android.vending/com.google.android.maps.MapsActivity}"
+  ],
+  "com.google.android.apps.maps": [
+    "ComponentInfo{com.google.android.apps.maps/com.google.android.apps.gmm.base.app.GoogleMapsApplication}",
+    "ComponentInfo{com.google.android.apps.maps/com.google.android.apps.messaging.ui.ConversationListActivity}"
+  ],
+  "com.google.android.apps.messaging": [
+    "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.openbeta.BugleOpenBeta_Application}",
+    "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.photos.home.HomeActivity}"
+  ],
+  "com.google.android.apps.photos": [
+    "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.PhotosRoot_Application}",
+    "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.tachyon.MainActivity}"
+  ],
+  "com.google.android.apps.tachyon": [
+    "ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.Tachyon_Application}",
+    "ComponentInfo{com.google.android.apps.tachyon/com.google.android.gm.ConversationListActivityGmail}"
+  ],
+  "com.google.android.gm": [
+    "ComponentInfo{com.google.android.gm/com.google.android.apps.gmail.application.tiktok.Hub_Application}",
+    "ComponentInfo{com.google.android.gm/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}"
+  ],
+  "com.google.android.youtube": [
+    "ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.YouTubeTikTokRoot_Application}",
+    "ComponentInfo{com.google.android.youtube/com.samsung.android.contacts.contactslist.PeopleActivity}"
+  ],
+  "com.samsung.android.app.contacts": [
+    "ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.contacts.ContactApplication}",
+    "ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.dialer.DialtactsActivity}"
+  ],
+  "com.samsung.android.dialer": [
+    "ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialerApplication}",
+    "ComponentInfo{com.samsung.android.dialer/com.sec.android.app.camera.Camera}"
+  ],
+  "com.sec.android.app.camera": [
+    "ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.CameraApplication}",
+    "ComponentInfo{com.sec.android.app.camera/com.samsung.android.gallery.app.activity.GalleryActivity}"
+  ],
+  "com.sec.android.gallery3d": [
+    "ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryApplication}",
+    "ComponentInfo{com.sec.android.gallery3d/ch.protonmail.android.RoutingActivity}"
+  ],
+  "ch.protonmail.android": [
+    "ComponentInfo{ch.protonmail.android/ch.protonmail.android.App}",
+    "ComponentInfo{ch.protonmail.android/com.google.android.apps.docs.app.NewMainProxyActivity}"
+  ],
+  "com.google.android.apps.docs": [
+    "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.drive.DriveApplication}",
+    "ComponentInfo{com.google.android.apps.docs/com.google.commerce.tapandpay.android.wallet.WalletActivity}"
+  ],
+  "com.google.android.apps.walletnfcrel": [
+    "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.wallet.variants.production.ProdWalletRoot_Application}",
+    "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.android.apps.youtube.music.activities.MusicActivity}"
+  ],
+  "com.google.android.apps.youtube.music": [
+    "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.application.YouTubeMusicTikTokRoot_Application}",
+    "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.videos.GoogleTvEntryPoint}"
+  ],
+  "com.google.android.videos": [
+    "ComponentInfo{com.google.android.videos/com.google.android.apps.play.movies.mobile.MobileVideosApplication}",
+    "ComponentInfo{com.google.android.videos/com.roblox.client.startup.LauncherAliasMain}"
+  ],
+  "com.roblox.client.samsunggalaxy": [
+    "ComponentInfo{com.roblox.client.samsunggalaxy/com.roblox.client.RobloxApplication}",
+    "ComponentInfo{com.roblox.client.samsunggalaxy/com.samsung.android.app.calendar.activity.MainActivity}"
+  ],
+  "com.samsung.android.calendar": [
+    "ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.CalendarApplication}",
+    "ComponentInfo{com.samsung.android.calendar/com.sec.android.app.popupcalculator.Calculator}"
+  ],
+  "com.sec.android.app.popupcalculator": [
+    "ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.CalculatorApplication}",
+    "ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.sbrowser.SBrowserMainActivity}"
+  ],
+  "com.sec.android.app.sbrowser": [
+    "ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserApplication}",
+    "ComponentInfo{com.sec.android.app.sbrowser/org.kustom.widget.picker.WidgetPicker}"
+  ],
+  "org.kustom.widget": [
+    "ComponentInfo{org.kustom.widget/org.kustom.widget.WidgetApp}",
+    "ComponentInfo{org.kustom.widget/com.google.android.apps.bard.shellapp.BardEntryPointActivity}"
+  ],
+  "com.google.android.apps.bard": [
+    "ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.Bard_Application}",
+    "ComponentInfo{com.google.android.apps.bard/com.google.android.googlequicksearchbox.SearchActivity}"
+  ],
+  "com.google.android.googlequicksearchbox": [
+    "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.binaries.velvet.app.VelvetMultiprocessRoot_Application}",
+    "ComponentInfo{com.google.android.googlequicksearchbox/com.sec.android.app.myfiles.ui.MainActivity}"
+  ],
+  "com.sec.android.app.myfiles": [
+    "ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.MyFilesApplication}",
+    "ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.samsungapps.SamsungAppsMainActivity}"
+  ],
+  "com.sec.android.app.samsungapps": [
+    "ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungApps}",
+    "ComponentInfo{com.sec.android.app.samsungapps/com.samsung.android.weather.app.AppLauncherActivity}"
+  ],
+  "com.sec.android.daemonapp": [
+    "ComponentInfo{com.sec.android.daemonapp/com.sec.android.daemonapp.App}",
+    "ComponentInfo{com.sec.android.daemonapp/app.morphe.manager.MainActivity_Default}"
+  ],
+  "app.morphe.manager": [
+    "ComponentInfo{app.morphe.manager/app.morphe.manager.ManagerApplication}",
+    "ComponentInfo{app.morphe.manager/bin.mt.plus.MainDarkIcon}"
+  ],
+  "bin.mt.plus": [
+    "ComponentInfo{bin.mt.plus/l.ܽܿ֫}",
+    "ComponentInfo{bin.mt.plus/ch.protonvpn.android.RoutingActivity}"
+  ],
+  "ch.protonvpn.android": [
+    "ComponentInfo{ch.protonvpn.android/com.protonvpn.android.ProtonApplicationHilt}",
+    "ComponentInfo{ch.protonvpn.android/org.adblockplus.adblockplussbrowser.app.ui.LauncherActivity}"
+  ],
+  "com.betafish.adblocksbrowser": [
+    "ComponentInfo{com.betafish.adblocksbrowser/org.adblockplus.adblockplussbrowser.app.AbpApplication}",
+    "ComponentInfo{com.betafish.adblocksbrowser/com.deepseek.chat.MainActivity}"
+  ],
+  "com.deepseek.chat": [
+    "ComponentInfo{com.deepseek.chat/com.pairip.application.Application}",
+    "ComponentInfo{com.deepseek.chat/com.discord.main.MainCamo}"
+  ],
+  "com.discord": [
+    "ComponentInfo{com.discord/com.discord.MainApplication}",
+    "ComponentInfo{com.discord/com.exteragram.messenger.PsychosisIcon}"
+  ],
+  "com.exteragram.messenger": [
+    "ComponentInfo{com.exteragram.messenger/org.telegram.messenger.ApplicationLoader}",
+    "ComponentInfo{com.exteragram.messenger/com.github.android.main.MainActivity}"
+  ],
+  "com.github.android": [
+    "ComponentInfo{com.github.android/com.github.android.GitHubApplication}",
+    "ComponentInfo{com.github.android/com.glass.ios26tilt.Settings}"
+  ],
+  "com.glass.ios27tilt": [
+    "ComponentInfo{com.glass.ios27tilt/com.google.android.apps.wallpaper.picker.CategoryPickerActivity}"
+  ],
+  "com.google.android.apps.wallpaper": [
+    "ComponentInfo{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.WallpapersApplication}",
+    "ComponentInfo{com.google.android.apps.wallpaper/com.google.android.libraries.inputmethod.launcher.LauncherActivity}"
+  ],
+  "com.google.android.inputmethod.latin": [
+    "ComponentInfo{com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.latin.HiltLatinApp}",
+    "ComponentInfo{com.google.android.inputmethod.latin/com.mahmoudzadah.glassifywidgets.MainActivity}"
+  ],
+  "com.mahmoudzadah.glassifywidgets": [
+    "ComponentInfo{com.mahmoudzadah.glassifywidgets/com.pairip.application.Application}",
+    "ComponentInfo{com.mahmoudzadah.glassifywidgets/com.openai.chatgpt.MainActivity}"
+  ],
+  "com.openai.chatgpt": [
+    "ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.app.MainApplication}",
+    "ComponentInfo{com.openai.chatgpt/com.samsung.android.app.notes.memolist.MemoListActivity}"
+  ],
+  "com.samsung.android.app.notes": [
+    "ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.MemoApplication}",
+    "ComponentInfo{com.samsung.android.app.notes/com.samsung.android.game.gamehome.app.MainActivity}"
+  ],
+  "com.samsung.android.game.gamehome": [
+    "ComponentInfo{com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.GameLauncherApplication}",
+    "ComponentInfo{com.samsung.android.game.gamehome/com.samsung.android.goodlock.MainActivity}"
+  ],
+  "com.samsung.android.goodlock": [
+    "ComponentInfo{com.samsung.android.goodlock/com.samsung.android.goodlock.GoodLockApplication}",
+    "ComponentInfo{com.samsung.android.goodlock/com.samsung.android.keyscafe.main.ui.KeysCafeSplashActivity}"
+  ],
+  "com.samsung.android.keyscafe": [
+    "ComponentInfo{com.samsung.android.keyscafe/com.samsung.android.keyscafe.application.KeysCafeApplication}",
+    "ComponentInfo{com.samsung.android.keyscafe/com.samsung.android.soundassistant.activities.MainActivity}"
+  ],
+  "com.samsung.android.soundassistant": [
+    "ComponentInfo{com.samsung.android.soundassistant/com.samsung.android.soundassistant.SoundAssistantApp}",
+    "ComponentInfo{com.samsung.android.soundassistant/com.samsung.android.spay.ui.SpayMainActivity}"
+  ],
+  "com.samsung.android.spay": [
+    "ComponentInfo{com.samsung.android.spay/com.samsung.android.spay.SamsungPayMainApplication}",
+    "ComponentInfo{com.samsung.android.spay/com.samsung.android.themedesigner.ui.view.SplashComposeActivity}"
+  ],
+  "com.samsung.android.themedesigner": [
+    "ComponentInfo{com.samsung.android.themedesigner/com.samsung.android.themedesigner.ThemeDesignerApplication}",
+    "ComponentInfo{com.samsung.android.themedesigner/com.samsung.sree.ui.MainActivity}"
+  ],
+  "com.samsung.sree": [
+    "ComponentInfo{com.samsung.sree/com.samsung.sree.SreeApplication}",
+    "ComponentInfo{com.samsung.sree/com.sec.android.app.clockpackage.ClockPackage}"
+  ],
+  "com.sec.android.app.clockpackage": [
+    "ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackageApplication}",
+    "ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.voicenote.main.VNMainActivity}"
+  ],
+  "com.sec.android.app.voicenote": [
+    "ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VoiceNoteApplication}",
+    "ComponentInfo{com.sec.android.app.voicenote/com.supercell.brawlstars.GameApp}"
+  ],
+  "com.supercell.brawlstars": [
+    "ComponentInfo{com.supercell.brawlstars/com.supercell.titan.TitanApplication}",
+    "ComponentInfo{com.supercell.brawlstars/com.termux.app.TermuxActivity}"
+  ],
+  "com.termux": [
+    "ComponentInfo{com.termux/com.termux.app.TermuxApplication}",
+    "ComponentInfo{com.termux/com.valvesoftware.android.steam.community.MainActivity}"
+  ],
+  "com.valvesoftware.android.steam.community": [
+    "ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainApplication}",
+    "ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.friendsui.MainActivity}"
+  ],
+  "com.valvesoftware.android.steam.friendsui": [
+    "ComponentInfo{com.valvesoftware.android.steam.friendsui/com.valvesoftware.android.steam.friendsui.MainApplication}",
+    "ComponentInfo{com.valvesoftware.android.steam.friendsui/com.whatsapp.Main}"
+  ],
+  "com.whatsapp": [
+    "ComponentInfo{com.whatsapp/com.whatsapp.AppShell}",
+    "ComponentInfo{com.whatsapp/com.windukk.mod.icon.default}"
+  ],
+  "com.zhiliaoapp.musically": [
+    "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.aweme.app.host.AwemeHostApplication}",
+    "ComponentInfo{com.zhiliaoapp.musically/dev.idroid.panel.MainActivity}"
+  ],
+  "dev.idroid.panel": [
+    "ComponentInfo{dev.idroid.panel/df.root.MainActivity}"
+  ],
+  "df.root": [
+    "ComponentInfo{df.root/kz.sardarpro.altel.ui.launcher.LauncherActivity}"
+  ],
+  "kz.altel.app": [
+    "ComponentInfo{kz.altel.app/kz.sardarpro.altel.App}",
+    "ComponentInfo{kz.altel.app/kz.kaspi.mobile.activity.KaspiKzActivity}"
+  ],
+  "kz.kaspi.mobile": [
+    "ComponentInfo{kz.kaspi.mobile/o.setOnShowDatePicker}",
+    "ComponentInfo{kz.kaspi.mobile/kz.beemobile.homebank.ui.splash.SplashActivity}"
+  ],
+  "kz.kkb.homebank": [
+    "ComponentInfo{kz.kkb.homebank/kz.beemobile.homebank.ui.HomebankApp}",
+    "ComponentInfo{kz.kkb.homebank/me.weishu.kernelsu.ui.MainActivity}"
+  ],
+  "me.weishu.kernelsu": [
+    "ComponentInfo{me.weishu.kernelsu/me.weishu.kernelsu.KernelSUApplication}",
+    "ComponentInfo{me.weishu.kernelsu/moe.shizuku.manager.MainActivity}"
+  ],
+  "moe.shizuku.privileged.api": [
+    "ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.ShizukuApplication}",
+    "ComponentInfo{moe.shizuku.privileged.api/org.lsposed.corepatch.LauncherAlias}"
+  ],
+  "org.lsposed.corepatch": [
+    "ComponentInfo{org.lsposed.corepatch/org.lsposed.corepatch.App}",
+    "ComponentInfo{org.lsposed.corepatch/proton.android.authenticator.app.ui.MainActivity}"
+  ],
+  "proton.android.authenticator": [
+    "ComponentInfo{proton.android.authenticator/proton.android.authenticator.app.App}",
+    "ComponentInfo{proton.android.authenticator/proton.android.pass.ui.MainActivity}"
+  ],
+  "proton.android.pass": [
+    "ComponentInfo{proton.android.pass/proton.android.pass.App}",
+    "ComponentInfo{proton.android.pass/ru.ozon.app.android.ui.start.AppHostActivity}"
+  ],
+  "ru.ozon.app.android": [
+    "ComponentInfo{ru.ozon.app.android/ru.ozon.app.android.OzonApplication}"
+  ]
+}
