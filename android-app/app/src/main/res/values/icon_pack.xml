@@ -163,6 +163,25 @@
         <item>minecraft</item>
         <item>chess_com</item>
         <item>lichess</item>
+        <item>proton_authenticator</item>
+        <item>samsung_browser</item>
+        <item>samsung_wallet</item>
+        <item>gboard</item>
+        <item>exteragram</item>
+        <item>halyk</item>
+        <item>kernelsu</item>
+        <item>ios_phone</item>
+        <item>ios_camera</item>
+        <item>ios_settings</item>
+        <item>ios_weather</item>
+        <item>ios_clock</item>
+        <item>ios_calculator</item>
+        <item>ios_notes</item>
+        <item>ios_gallery</item>
+        <item>ios_files</item>
+        <item>ios_contacts</item>
+        <item>ios_voicenote</item>
+        <item>ios_reminders</item>
         <item>bugdroid_default</item>
     </string-array>
 </resources>

@@ -163,5 +163,24 @@
     <item drawable="minecraft" />
     <item drawable="chess_com" />
     <item drawable="lichess" />
+    <item drawable="proton_authenticator" />
+    <item drawable="samsung_browser" />
+    <item drawable="samsung_wallet" />
+    <item drawable="gboard" />
+    <item drawable="exteragram" />
+    <item drawable="halyk" />
+    <item drawable="kernelsu" />
+    <item drawable="ios_phone" />
+    <item drawable="ios_camera" />
+    <item drawable="ios_settings" />
+    <item drawable="ios_weather" />
+    <item drawable="ios_clock" />
+    <item drawable="ios_calculator" />
+    <item drawable="ios_notes" />
+    <item drawable="ios_gallery" />
+    <item drawable="ios_files" />
+    <item drawable="ios_contacts" />
+    <item drawable="ios_voicenote" />
+    <item drawable="ios_reminders" />
     <item drawable="bugdroid_default" />
 </resources>

@@ -1298,5 +1298,24 @@
     "packages": [
       "org.lichess.mobileapp"
     ]
-  }
+  },
+  {"id": "proton_authenticator", "label": "Proton Auth", "source": "thesvg:proton-authenticator", "packages": ["proton.android.authenticator"]},
+  {"id": "samsung_browser", "label": "Samsung Internet", "source": "thesvg:samsung-browser", "packages": ["com.sec.android.app.sbrowser"]},
+  {"id": "samsung_wallet", "label": "Samsung Wallet", "source": "thesvg:samsung-pay", "packages": ["com.samsung.android.spay"]},
+  {"id": "gboard", "label": "Gboard", "source": "dashboard-icons:gboard", "packages": ["com.google.android.inputmethod.latin"]},
+  {"id": "exteragram", "label": "exteraGram", "source": "local:exteragram.svg", "packages": ["com.exteragram.messenger"]},
+  {"id": "halyk", "label": "Halyk", "source": "local:halyk.svg", "packages": ["kz.kkb.homebank"]},
+  {"id": "kernelsu", "label": "KernelSU", "source": "local:kernelsu.png", "packages": ["me.weishu.kernelsu"]},
+  {"id": "ios_phone", "label": "Phone", "source": "local:ios_phone.png", "full_bleed_ios": true, "packages": ["com.samsung.android.dialer", "com.google.android.dialer"]},
+  {"id": "ios_camera", "label": "Camera", "source": "local:ios_camera.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.camera", "com.google.android.GoogleCamera"]},
+  {"id": "ios_settings", "label": "Settings", "source": "local:ios_settings.png", "full_bleed_ios": true, "packages": ["com.android.settings"]},
+  {"id": "ios_weather", "label": "Weather", "source": "local:ios_weather.png", "full_bleed_ios": true, "packages": ["com.sec.android.daemonapp"]},
+  {"id": "ios_clock", "label": "Clock", "source": "local:ios_clock.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.clockpackage", "com.google.android.deskclock"]},
+  {"id": "ios_calculator", "label": "Calculator", "source": "local:ios_calculator.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.popupcalculator", "com.google.android.calculator"]},
+  {"id": "ios_notes", "label": "Notes", "source": "local:ios_notes.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.notes"]},
+  {"id": "ios_gallery", "label": "Gallery", "source": "local:ios_gallery.png", "full_bleed_ios": true, "packages": ["com.sec.android.gallery3d"]},
+  {"id": "ios_files", "label": "Files", "source": "local:ios_files.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.myfiles", "com.google.android.apps.nbu.files"]},
+  {"id": "ios_contacts", "label": "Contacts", "source": "local:ios_contacts.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.contacts"]},
+  {"id": "ios_voicenote", "label": "Voice Memos", "source": "local:ios_voicenote.png", "full_bleed_ios": true, "packages": ["com.sec.android.app.voicenote"]},
+  {"id": "ios_reminders", "label": "Reminders", "source": "local:ios_reminders.png", "full_bleed_ios": true, "packages": ["com.samsung.android.app.reminder"]}
 ]

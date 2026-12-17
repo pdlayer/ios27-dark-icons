@@ -5,6 +5,18 @@
     <iconupon img1="iconupon" />
     <scale factor="0.72" />
 
+    <!-- Generic Launcher Shortcuts -->
+    <item component=":BROWSER" drawable="samsung_browser" />
+    <item component=":CALCULATOR" drawable="ios_calculator" />
+    <item component=":CALENDAR" drawable="calendar_17" />
+    <item component=":CAMERA" drawable="ios_camera" />
+    <item component=":CLOCK" drawable="ios_clock" />
+    <item component=":CONTACTS" drawable="ios_contacts" />
+    <item component=":EMAIL" drawable="gmail" />
+    <item component=":GALLERY" drawable="ios_gallery" />
+    <item component=":PHONE" drawable="ios_phone" />
+    <item component=":SMS" drawable="google_messages" />
+
     <!-- Dynamic Calendar -->
     <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="calendar_" />
     <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />
@@ -201,4 +213,48 @@
     <item component="ComponentInfo{com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity}" drawable="minecraft" />
     <item component="ComponentInfo{com.chess/com.chess.MainActivity}" drawable="chess_com" />
     <item component="ComponentInfo{org.lichess.mobileapp/org.lichess.mobileapp.MainActivity}" drawable="lichess" />
+    <item component="ComponentInfo{proton.android.authenticator/proton.android.authenticator.app.App}" drawable="proton_authenticator" />
+    <item component="ComponentInfo{proton.android.authenticator/proton.android.pass.ui.MainActivity}" drawable="proton_authenticator" />
+    <item component="ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserApplication}" drawable="samsung_browser" />
+    <item component="ComponentInfo{com.sec.android.app.sbrowser/org.kustom.widget.picker.WidgetPicker}" drawable="samsung_browser" />
+    <item component="ComponentInfo{com.samsung.android.spay/com.samsung.android.spay.SamsungPayMainApplication}" drawable="samsung_wallet" />
+    <item component="ComponentInfo{com.samsung.android.spay/com.samsung.android.themedesigner.ui.view.SplashComposeActivity}" drawable="samsung_wallet" />
+    <item component="ComponentInfo{com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.latin.HiltLatinApp}" drawable="gboard" />
+    <item component="ComponentInfo{com.google.android.inputmethod.latin/com.mahmoudzadah.glassifywidgets.MainActivity}" drawable="gboard" />
+    <item component="ComponentInfo{com.exteragram.messenger/org.telegram.messenger.ApplicationLoader}" drawable="exteragram" />
+    <item component="ComponentInfo{com.exteragram.messenger/com.github.android.main.MainActivity}" drawable="exteragram" />
+    <item component="ComponentInfo{kz.kkb.homebank/kz.beemobile.homebank.ui.HomebankApp}" drawable="halyk" />
+    <item component="ComponentInfo{kz.kkb.homebank/me.weishu.kernelsu.ui.MainActivity}" drawable="halyk" />
+    <item component="ComponentInfo{me.weishu.kernelsu/me.weishu.kernelsu.KernelSUApplication}" drawable="kernelsu" />
+    <item component="ComponentInfo{me.weishu.kernelsu/moe.shizuku.manager.MainActivity}" drawable="kernelsu" />
+    <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialerApplication}" drawable="ios_phone" />
+    <item component="ComponentInfo{com.samsung.android.dialer/com.sec.android.app.camera.Camera}" drawable="ios_phone" />
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.MainActivity}" drawable="ios_phone" />
+    <item component="ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.CameraApplication}" drawable="ios_camera" />
+    <item component="ComponentInfo{com.sec.android.app.camera/com.samsung.android.gallery.app.activity.GalleryActivity}" drawable="ios_camera" />
+    <item component="ComponentInfo{com.google.android.GoogleCamera/com.google.android.GoogleCamera.MainActivity}" drawable="ios_camera" />
+    <item component="ComponentInfo{com.android.settings/com.android.settings.SettingsApplication}" drawable="ios_settings" />
+    <item component="ComponentInfo{com.android.settings/com.android.vending.AssetBrowserActivity}" drawable="ios_settings" />
+    <item component="ComponentInfo{com.sec.android.daemonapp/com.sec.android.daemonapp.App}" drawable="ios_weather" />
+    <item component="ComponentInfo{com.sec.android.daemonapp/app.morphe.manager.MainActivity_Default}" drawable="ios_weather" />
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackageApplication}" drawable="ios_clock" />
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.voicenote.main.VNMainActivity}" drawable="ios_clock" />
+    <item component="ComponentInfo{com.google.android.deskclock/com.google.android.deskclock.MainActivity}" drawable="ios_clock" />
+    <item component="ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.CalculatorApplication}" drawable="ios_calculator" />
+    <item component="ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.sbrowser.SBrowserMainActivity}" drawable="ios_calculator" />
+    <item component="ComponentInfo{com.google.android.calculator/com.google.android.calculator.MainActivity}" drawable="ios_calculator" />
+    <item component="ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.MemoApplication}" drawable="ios_notes" />
+    <item component="ComponentInfo{com.samsung.android.app.notes/com.samsung.android.game.gamehome.app.MainActivity}" drawable="ios_notes" />
+    <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryApplication}" drawable="ios_gallery" />
+    <item component="ComponentInfo{com.sec.android.gallery3d/ch.protonmail.android.RoutingActivity}" drawable="ios_gallery" />
+    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.MyFilesApplication}" drawable="ios_files" />
+    <item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.samsungapps.SamsungAppsMainActivity}" drawable="ios_files" />
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.MainActivity}" drawable="ios_files" />
+    <item component="ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.contacts.ContactApplication}" drawable="ios_contacts" />
+    <item component="ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.dialer.DialtactsActivity}" drawable="ios_contacts" />
+    <item component="ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VoiceNoteApplication}" drawable="ios_voicenote" />
+    <item component="ComponentInfo{com.sec.android.app.voicenote/com.supercell.brawlstars.GameApp}" drawable="ios_voicenote" />
+    <item component="ComponentInfo{com.samsung.android.app.reminder/com.samsung.android.app.reminder.MainActivity}" drawable="ios_reminders" />
+    <item component="ComponentInfo{org.lsposed.corepatch/org.lsposed.corepatch.App}" drawable="bugdroid_default" />
+    <item component="ComponentInfo{org.lsposed.corepatch/proton.android.authenticator.app.ui.MainActivity}" drawable="bugdroid_default" />
 </resources>

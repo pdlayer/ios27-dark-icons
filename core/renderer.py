@@ -87,8 +87,17 @@ def create_dark_squircle_base(size: int = RENDER_SIZE) -> tuple[Image.Image, Ima
             gpx[x, y] = (r, g, b, 255)
 
     bg.paste(grad, (0, 0), mask)
+
+    # Proper RGBA DST_OUT mask: transparent inside squircle (0,0,0,0), opaque black outside (0,0,0,255)
+    dst_out_mask = Image.new("RGBA", (size, size), (0, 0, 0, 255))
+    m_px = mask.load()
+    d_px = dst_out_mask.load()
+    for y in range(size):
+        for x in range(size):
+            d_px[x, y] = (0, 0, 0, 255 - m_px[x, y])
+
     upon = Image.new("RGBA", (size, size), (255, 255, 255, 0))
-    return bg, mask, upon
+    return bg, dst_out_mask, upon
 
 
 def rasterize_svg(svg_path: Path, target_size: int = 600) -> Image.Image:
@@ -231,6 +240,19 @@ def render_single_entry(entry: dict, base: Image.Image, upon: Image.Image) -> tu
     provider, slug = entry["source"].split(":", 1)
     was_lifted = False
 
+    if entry.get("full_bleed_ios"):
+        src = LOCAL_DIR / slug
+        margin = int(RENDER_SIZE * 0.04)
+        inner_size = RENDER_SIZE - 2 * margin
+        img = Image.open(src).convert("RGBA").resize((inner_size, inner_size), Image.Resampling.LANCZOS)
+        canvas = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+        canvas.paste(img, (margin, margin))
+        sq_mask = create_squircle_mask(RENDER_SIZE, margin=margin, exponent=4.6)
+        out_img = Image.new("RGBA", (RENDER_SIZE, RENDER_SIZE), (0, 0, 0, 0))
+        out_img.paste(canvas, (0, 0), sq_mask)
+        out_img.resize((ICON_SIZE, ICON_SIZE), Image.Resampling.LANCZOS).save(OUT_DRAWABLE / f"{icon_id}.png")
+        return icon_id, label, False
+
     if provider == "local":
         src = LOCAL_DIR / slug
         if icon_id == "kaspi":
@@ -274,6 +296,18 @@ def write_android_xmls(catalog: list[dict]) -> None:
         '    <iconupon img1="iconupon" />',
         '    <scale factor="0.72" />',
         "",
+        "    <!-- Generic Launcher Shortcuts -->",
+        '    <item component=":BROWSER" drawable="samsung_browser" />',
+        '    <item component=":CALCULATOR" drawable="ios_calculator" />',
+        '    <item component=":CALENDAR" drawable="calendar_17" />',
+        '    <item component=":CAMERA" drawable="ios_camera" />',
+        '    <item component=":CLOCK" drawable="ios_clock" />',
+        '    <item component=":CONTACTS" drawable="ios_contacts" />',
+        '    <item component=":EMAIL" drawable="gmail" />',
+        '    <item component=":GALLERY" drawable="ios_gallery" />',
+        '    <item component=":PHONE" drawable="ios_phone" />',
+        '    <item component=":SMS" drawable="google_messages" />',
+        "",
         "    <!-- Dynamic Calendar -->",
         '    <calendar component="ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}" prefix="calendar_" />',
         '    <calendar component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_" />',
@@ -295,6 +329,10 @@ def write_android_xmls(catalog: list[dict]) -> None:
                     af_lines.append(f'    <item component="{escape(comp)}" drawable="{escape(icon_id)}" />')
             else:
                 af_lines.append(f'    <item component="ComponentInfo{{{escape(pkg)}/{escape(pkg)}.MainActivity}}" drawable="{escape(icon_id)}" />')
+
+    # System / iconless placeholder mapping (e.g. CorePatch)
+    for comp in device_comps.get("org.lsposed.corepatch", []):
+        af_lines.append(f'    <item component="{escape(comp)}" drawable="bugdroid_default" />')
 
     dr_lines.append('    <item drawable="bugdroid_default" />')
     ip_lines.append("        <item>bugdroid_default</item>")

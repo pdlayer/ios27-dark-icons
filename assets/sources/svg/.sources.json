@@ -158,5 +158,9 @@
   "minecraft": "dashboard-icons:minecraft",
   "patreon": "dashboard-icons:patreon",
   "airbnb": "url:https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/airbnb/default.svg",
-  "metamask": "url:https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/metamask/default.svg"
+  "metamask": "url:https://raw.githubusercontent.com/glincker/thesvg/main/public/icons/metamask/default.svg",
+  "samsung_browser": "thesvg:samsung-browser",
+  "samsung_wallet": "thesvg:samsung-pay",
+  "proton_authenticator": "thesvg:proton-authenticator",
+  "gboard": "dashboard-icons:gboard"
 }
