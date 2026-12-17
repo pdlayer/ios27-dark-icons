@@ -239,5 +239,6 @@
     <item component="ComponentInfo{com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.picker.CategoryPickerActivity}" drawable="google_wallpapers" />
     <item component="ComponentInfo{com.mahmoudzadah.glassifywidgets/com.mahmoudzadah.glassifywidgets.MainActivity}" drawable="glassify" />
     <item component="ComponentInfo{com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.app.MainActivity}" drawable="samsung_gaming_hub" />
+    <item component="ComponentInfo{com.glass.ios27tilt/com.glass.ios26tilt.Settings}" drawable="ilauncher" />
     <item component="ComponentInfo{org.lsposed.corepatch/org.lsposed.corepatch.LauncherAlias}" drawable="bugdroid_default" />
 </resources>

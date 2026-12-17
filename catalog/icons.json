@@ -1622,5 +1622,13 @@
     "packages": [
       "com.samsung.android.game.gamehome"
     ]
+  },
+  {
+    "id": "ilauncher",
+    "label": "i Launcher",
+    "source": "local:ilauncher.png",
+    "packages": [
+      "com.glass.ios27tilt"
+    ]
   }
 ]

@@ -200,6 +200,7 @@
         <item>google_wallpapers</item>
         <item>glassify</item>
         <item>samsung_gaming_hub</item>
+        <item>ilauncher</item>
         <item>bugdroid_default</item>
     </string-array>
 </resources>
